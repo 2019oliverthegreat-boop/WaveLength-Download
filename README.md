@@ -11,13 +11,14 @@
 Needs Windows 10 or 11 (64-bit), a graphics card that supports Vulkan or DirectX 12, and about 3 GB of free disk space.
 
 ## Play online with friends
-- **Host:** Play > Host multiplayer. The lobby shows the address friends join with. Press **Copy address** and send it to them.
-- **Join:** Play > Join multiplayer. Paste the host's address and press **Connect**.
+Everyone needs the same version. Press **Check for updates** on the main menu first: from 1.1.0 on, updates download in the game, no reinstall.
 
-If the lobby says the router didn't open the port, the host can:
-- turn on UPnP in the router, or
-- forward **UDP port 7777** to the host PC, or
-- have everyone install [Tailscale](https://tailscale.com) (free) and join with the host's `100.x.x.x` address.
+- **Host:** Play > Host multiplayer > **Host online room**. The lobby shows a 5-letter room code. Press **Copy code** and send it to your friends.
+- **Join:** Play > Join multiplayer. Type the code and press **Join room**.
+
+No addresses, router setup or Tailscale needed. The top right of a match shows ping, packet loss and frame rate (F3 hides it).
+
+Playing on the same home network, or over Tailscale? **Host by address** and **Join by address** still work.
 
 The README installed with the game has the full steps.
 
