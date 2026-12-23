@@ -1,6 +1,6 @@
 # WaveLength: download for Windows
 
-**[Download the installer (WaveLength-Setup-1.1.0.exe, about 1.5 GB)](https://github.com/2019oliverthegreat-boop/WaveLength-Download/releases/download/v1.1.0/WaveLength-Setup-1.1.0.exe)**. The game then updates itself to the newest version (currently 1.1.3) from the main menu.
+**[Download the installer (WaveLength-Setup-1.1.0.exe, about 1.5 GB)](https://github.com/2019oliverthegreat-boop/WaveLength-Download/releases/download/v1.1.0/WaveLength-Setup-1.1.0.exe)**. The game then updates itself to the newest version (currently 1.1.4) from the main menu.
 
 ## Install
 1. Run the installer. A newer installer updates an older install and keeps your saves.
